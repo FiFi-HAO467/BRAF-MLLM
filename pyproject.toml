@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "braf-mllm"
+version = "0.1.0"
+description = "Supervised multimodal BRAF mutation prediction with Qwen2.5-VL."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+include = ["braf_mllm*"]
